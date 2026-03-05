@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">lec4_async</string>
+
+    <string name="app_title">Leccion 4 simulacion carga asíncrona</string>
+    <string name="dwld_btn">Iniciar descarga</string>
+
+
+
+
+</resources>
